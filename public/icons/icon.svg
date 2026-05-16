@@ -1,0 +1,8 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="120" fill="#0A0A0A"/>
+  <circle cx="256" cy="256" r="180" fill="#F97316"/>
+  <circle cx="256" cy="256" r="120" fill="#111827"/>
+  <path d="M256 130C217.34 130 186 161.34 186 200C186 255 256 352 256 352C256 352 326 255 326 200C326 161.34 294.66 130 256 130Z" fill="#F97316"/>
+  <circle cx="256" cy="200" r="32" fill="#FFFFFF"/>
+  <text x="256" y="414" font-size="62" font-family="Arial, sans-serif" font-weight="700" text-anchor="middle" fill="white">VA</text>
+</svg>
