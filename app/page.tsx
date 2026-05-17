@@ -1,4 +1,6 @@
 import Link from "next/link";
+import DestinationMap from "@/components/map/DestinationMap";
+
 import {
   ArrowRight,
   BarChart3,
@@ -268,6 +270,9 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      {/* MAPA TURÍSTICO */}
+      <DestinationMap />
 
       {/* COMO FUNCIONA */}
       <section className="mx-auto max-w-7xl px-5 pb-14 md:px-6 md:pb-20">
